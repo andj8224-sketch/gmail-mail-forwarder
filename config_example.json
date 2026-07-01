@@ -1,0 +1,17 @@
+{
+  "gmail": {
+    "email": "your_email@gmail.com",
+    "app_password": "xxxx xxxx xxxx xxxx"
+  },
+  "forward_to": {
+    "email": "target_email@qq.com",
+    "smtp_server": "smtp.qq.com",
+    "smtp_port": 465,
+    "smtp_user": "target_email@qq.com",
+    "smtp_password": "qq_authorization_code"
+  },
+  "settings": {
+    "check_interval_seconds": 300,
+    "enable_logging": true
+  }
+}
